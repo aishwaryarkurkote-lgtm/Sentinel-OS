@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #050811;
+    background-image:
+      radial-gradient(circle at 15% 0%, rgba(59, 130, 246, 0.08), transparent 40%),
+      radial-gradient(circle at 85% 10%, rgba(139, 92, 246, 0.08), transparent 35%);
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #070b16;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #1e2942;
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #334155;
+  }
+}
+
+.cyber-card {
+  @apply rounded-xl border border-slate-800/80 bg-[#0B1120]/90 backdrop-blur-sm;
+}
+
+.cyber-grid-bg {
+  background-size: 32px 32px;
+  background-image:
+    linear-gradient(to right, rgba(30, 41, 66, 0.22) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(30, 41, 66, 0.22) 1px, transparent 1px);
+}
